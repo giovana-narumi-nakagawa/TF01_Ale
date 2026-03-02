@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff7f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #c97c5d;
+  color: #ffffff;
+  padding: 1.2rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+}
+
+.destaque {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.destaque h2 {
+  margin-bottom: 1rem;
+  color: #a8644a;
+}
+
+.lista-servicos {
+  max-width: 600px;
+  margin: auto;
+  list-style: square;
+  font-size: 1.1rem;
+}
+
+.lista-servicos li {
+  margin-bottom: 0.6rem;
+}
+
+.form-contato {
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-contato label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.form-contato input,
+.form-contato textarea {
+  margin-top: 0.3rem;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  outline: none;
+  border-color: #c97c5d;
+}
+
+.form-contato button {
+  margin-top: 1.2rem;
+  padding: 0.7rem;
+  background-color: #c97c5d;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-contato button:hover {
+  background-color: #a8644a;
+}
+
+footer {
+  background-color: #eeeeee;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+.erro {
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.erro h1 {
+  font-size: 4rem;
+  color: #c97c5d;
+}
+
+.erro a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #c97c5d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.erro a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
